@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "test-xapi:create": "Create TestXapi related data",
+    "test-xapi:read": "View TestXapi related data",
+    "test-xapi:update": "Update TestXapi related data",
+    "test-xapi:delete": "Delete TestXapi related data"
+  }
+}

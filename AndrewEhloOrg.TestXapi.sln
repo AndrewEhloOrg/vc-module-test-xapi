@@ -1,0 +1,64 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32630.192
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{7459C575-D76B-4D50-9633-FD12EE06910B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AndrewEhloOrg.TestXapi.Web", "src\AndrewEhloOrg.TestXapi.Web\AndrewEhloOrg.TestXapi.Web.csproj", "{4A2105A7-51BA-43A8-98B7-0EB26C795CC6}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AndrewEhloOrg.TestXapi.Data", "src\AndrewEhloOrg.TestXapi.Data\AndrewEhloOrg.TestXapi.Data.csproj", "{B013F2BA-1612-4BE9-9F06-963BE609A687}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AndrewEhloOrg.TestXapi.Core", "src\AndrewEhloOrg.TestXapi.Core\AndrewEhloOrg.TestXapi.Core.csproj", "{49044E6B-D519-424F-B7D4-71C7D43F8345}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{C761C334-CB62-4B12-A620-08724794C257}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AndrewEhloOrg.TestXapi.Tests", "tests\AndrewEhloOrg.TestXapi.Tests\AndrewEhloOrg.TestXapi.Tests.csproj", "{E342CFED-50A0-4C86-93D3-FFFFC1BEC9C8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{C2583E4C-03C1-4425-A84C-85EA907FDFBF}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		.gitignore = .gitignore
+		Directory.Build.props = Directory.Build.props
+		LICENSE = LICENSE
+		module.ignore = module.ignore
+		README.md = README.md
+		AndrewEhloOrg.TestXapi.sln.DotSettings = AndrewEhloOrg.TestXapi.sln.DotSettings
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A2105A7-51BA-43A8-98B7-0EB26C795CC6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A2105A7-51BA-43A8-98B7-0EB26C795CC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A2105A7-51BA-43A8-98B7-0EB26C795CC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A2105A7-51BA-43A8-98B7-0EB26C795CC6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B013F2BA-1612-4BE9-9F06-963BE609A687}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B013F2BA-1612-4BE9-9F06-963BE609A687}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B013F2BA-1612-4BE9-9F06-963BE609A687}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B013F2BA-1612-4BE9-9F06-963BE609A687}.Release|Any CPU.Build.0 = Release|Any CPU
+		{49044E6B-D519-424F-B7D4-71C7D43F8345}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49044E6B-D519-424F-B7D4-71C7D43F8345}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49044E6B-D519-424F-B7D4-71C7D43F8345}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49044E6B-D519-424F-B7D4-71C7D43F8345}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E342CFED-50A0-4C86-93D3-FFFFC1BEC9C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E342CFED-50A0-4C86-93D3-FFFFC1BEC9C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E342CFED-50A0-4C86-93D3-FFFFC1BEC9C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E342CFED-50A0-4C86-93D3-FFFFC1BEC9C8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4A2105A7-51BA-43A8-98B7-0EB26C795CC6} = {7459C575-D76B-4D50-9633-FD12EE06910B}
+		{B013F2BA-1612-4BE9-9F06-963BE609A687} = {7459C575-D76B-4D50-9633-FD12EE06910B}
+		{49044E6B-D519-424F-B7D4-71C7D43F8345} = {7459C575-D76B-4D50-9633-FD12EE06910B}
+		{E342CFED-50A0-4C86-93D3-FFFFC1BEC9C8} = {C761C334-CB62-4B12-A620-08724794C257}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {303DE15A-9533-4C96-931C-B993F0A34272}
+	EndGlobalSection
+EndGlobal
